@@ -27,3 +27,7 @@ known slower from the rules' own timings.
 
 Tests: `node test.mjs` covers the boundary cases; the kit's five public
 examples were also verified byte for byte.
+
+[![make.fun](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
+![rank](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/frostulent/makefun-json-flattener/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/frostulent/makefun-json-flattener/reward.svg)
